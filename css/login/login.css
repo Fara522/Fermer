@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 600px;
+    height: 100vh;
+    border: 2px solid #032c5f;
+    background: rgb(3, 22, 47);
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.login{
+    text-align: center;
+    font-family: sans-serif;
+    color: white;
+    margin-bottom: 50px;
+}
+.card {
+    margin: 100px;
+    margin-top: 180px;
+    transition: 600ms;
+}
+.card:hover {
+    transform: scale(1.2);
+}
+input {
+    width: 400px;
+    margin: 20px auto;
+    padding: 16px;
+    outline: none;
+    border:2px solid #016cef;
+    border-radius: 10px;
+}
+.button {
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    transition: 500ms;
+}
+.button:hover {
+    background: #032c5f;
+    color: white;
+    transform: scale(1.2);
+}

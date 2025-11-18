@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a  {
+    text-decoration: none;
+}
+ul , li {
+    list-style: none;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~ Nav start ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+.nav {
+    height: 80px;
+    background: #091242;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+.cards_nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    background: #091242;
+}
+.card_nav {
+    display: flex;
+}
+.img_nav_logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 15px 0;
+}
+.list {
+    display: flex;
+    column-gap: 20px;
+    margin-top: 30px;
+}
+.nav_link {
+    padding: 12px;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    font-size: 16px;
+    border: 1px solid #032D5F;
+    border-radius: 10px;
+    transition: 500ms;
+}
+.nav_link:hover{
+    background: #000;
+    border-radius: 10px;
+    background: #032D5F;
+    transform: scale(10,5);
+}
+
+.login_item {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #032D5F;
+    border-radius: 10px;
+    margin: 20px 0 0 70px;
+    position: relative;
+    transition: 700ms;
+}
+.login_parol {
+    position: absolute;
+    padding: 7.5px;
+}
+.login_item:hover {
+    transform: scale(1.5);
+}
+
+body {
+    background: #7c9dc64a;
+}
+
+/* ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ Section start ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+.section {
+    margin-top: 100px;
+}
+#sabzovot , #mevalar {
+    text-align: center;
+    font-family: sans-serif;
+    color: #1C1F35;
+    font-size: 40px;
+    margin: 20px 0;
+
+}
+.cards {
+    display: flex;
+    gap: 20px;
+}
+.card {
+    width: 370px;
+    height: 500px;
+    border-radius: 10px;
+    border: 2px solid #032D5F;
+    background: white;
+}
+.img_sabzovot {
+    width: 365px;
+    height: 260px;
+    border-radius: 10px;
+}
+
+.nomi_card {
+    margin: 20px;
+}
+.meva_nomi {
+    font-family: sans-serif;
+}
+.meva_malumot {
+    font-family: sans-serif;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.like_icon {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+svg {
+    margin-right: 15px;
+}
+.narxi {
+    font-family: sans-serif;
+    margin-right: 20px;
+    font-weight: 500;
+}
